@@ -240,14 +240,5 @@ http://localhost:8080/{code}
 
 You should be redirected to the original URL.
 
-### What To Show On Your Resume
 
-- **Built** a production-style backend URL shortener with:
-  - Spring Boot, MySQL (JPA), Redis (cache).
-  - REST APIs for create + redirect.
-  - Base62 ID-to-short-code encoding.
-  - Caching with `@Cacheable` + `@EnableCaching`.
-  - Containerization via Docker + Docker Compose.
-
-This is a complete, working backend you can run locally or in containers and demo to recruiters.
 
